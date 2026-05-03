@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ═══════════════════════════════════════════
+       SEO PRIMARY META TAGS
+  ═══════════════════════════════════════════ -->
+
+  <title>Inteligencia Natural | Team Building, Talleres y BTL Empresarial – Bogotá, Colombia</title>
+  <meta name="description" content="Potencia la creatividad y el flujo de tus equipos con Inteligencia Natural. Team Building, facilitación, talleres empresariales y BTL en Bogotá, Colombia, Ecuador, Perú y Chile." />
+  <meta name="keywords" content="team building bogotá, talleres empresariales colombia, BTL corporativo, facilitación agile, actividades de integración de equipos, talleres creativos empresas, inteligencia natural, team building colombia" />
+  <meta name="author" content="Inteligencia Natural" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://inteligencianatural.studio/" />
+
+  <!-- ═══════════════════════════════════════════
+       OPEN GRAPH (Facebook / LinkedIn)
+  ═══════════════════════════════════════════ -->
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://inteligencianatural.studio/" />
+  <meta property="og:title" content="Inteligencia Natural | Team Building & Talleres Empresariales" />
+  <meta property="og:description" content="El punto máximo de la inteligencia humana es la creatividad. Potenciamos equipos desde el ser humano con experiencias de juego, arte y metodología Agile." />
+  <meta property="og:image" content="https://inteligencianatural.studio/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- ═══════════════════════════════════════════
+       TWITTER CARD
+  ═══════════════════════════════════════════ -->
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inteligencia Natural | Team Building & BTL" />
+  <meta name="twitter:description" content="Experiencias que cruzan el arte, el juego y la metodología Agile para potenciar equipos empresariales." />
+  <meta name="twitter:image" content="https://inteligencianatural.studio/assets/og-image.jpg" />
+
+  <!-- ═══════════════════════════════════════════
+       STRUCTURED DATA (Schema.org)
+  ═══════════════════════════════════════════ -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Inteligencia Natural",
+    "description": "Team Building, talleres empresariales, facilitación y BTL. Experiencias que cruzan arte y metodología Agile para potenciar equipos.",
+    "url": "https://inteligencianatural.studio",
+    "areaServed": ["Bogotá", "Colombia", "Ecuador", "Perú", "Chile"],
+    "serviceType": ["Team Building", "Talleres Empresariales", "BTL Corporativo", "Facilitación"],
+    "priceRange": "$$",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "availableLanguage": "Spanish"
+    }
+  }
+  </script>
+
+  <!-- ═══════════════════════════════════════════
+       FONTS
+  ═══════════════════════════════════════════ -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════
+       RESET & VARIABLES
+    ═══════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream:    #F5F0E8;
+      --warm:     #EDE6D6;
+      --earth:    #C8A96E;
+      --clay:     #A0522D;
+      --forest:   #2D4A3E;
+      --midnight: #1A1A2E;
+      --spark:    #E8C547;
+      --soft-red: #C0392B;
+      --text:     #1C1C1C;
+      --muted:    #6B6B6B;
+      --ff-display: 'Playfair Display', serif;
+      --ff-body:    'DM Sans', sans-serif;
+      --ff-mono:    'Space Mono', monospace;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--ff-body);
+      background: var(--cream);
+      color: var(--text);
+      overflow-x: hidden;
+      cursor: default;
+    }
+
+    ::selection { background: var(--earth); color: white; }
+
+    /* ═══════════════════════════════════════════
+       SCROLLBAR
+    ═══════════════════════════════════════════ */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--warm); }
+    ::-webkit-scrollbar-thumb { background: var(--earth); border-radius: 3px; }
+
+    /* ═══════════════════════════════════════════
+       NAV
+    ═══════════════════════════════════════════ */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.2rem 5%;
+      background: rgba(245, 240, 232, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200, 169, 110, 0.3);
+      transition: all 0.3s;
+    }
+
+    .nav-logo {
+      font-family: var(--ff-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--forest);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-logo span { color: var(--earth); font-style: italic; }
+
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--text);
+      text-decoration: none; transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--earth); }
+
+    .nav-cta {
+      background: var(--forest); color: white !important;
+      padding: 0.5rem 1.2rem; border-radius: 2rem;
+    }
+
+    .nav-cta:hover { background: var(--earth) !important; color: white !important; }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px;
+    }
+    .hamburger span { width: 24px; height: 2px; background: var(--forest); display: block; transition: all 0.3s; }
+
+    /* ═══════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      display: grid; grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 8rem 5% 4rem;
+      gap: 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 60% 60% at 80% 50%, rgba(200,169,110,0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 10% 80%, rgba(45,74,62,0.08) 0%, transparent 60%);
+    }
+
+    .hero-noise {
+      position: absolute; inset: 0; opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-size: 200px;
+    }
+
+    .hero-left { position: relative; z-index: 2; }
+
+    .hero-eyebrow {
+      font-family: var(--ff-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--earth);
+      margin-bottom: 1.5rem;
+      display: flex; align-items: center; gap: 1rem;
+    }
+
+    .hero-eyebrow::before {
+      content: '';
+      width: 40px; height: 1px;
+      background: var(--earth);
+    }
+
+    .hero-title {
+      font-family: var(--ff-display);
+      font-size: clamp(3rem, 5.5vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1.0;
+      letter-spacing: -0.03em;
+      color: var(--midnight);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--forest);
+      display: block;
+    }
+
+    .hero-title .accent {
+      color: var(--earth);
+      -webkit-text-stroke: 0px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: var(--muted);
+      margin: 1.5rem 0 2.5rem;
+      max-width: 480px;
+    }
+
+    .hero-ctas {
+      display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      color: white;
+      padding: 0.9rem 2rem;
+      border-radius: 3rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
+      transition: all 0.3s;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      background: var(--earth);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(200,169,110,0.3);
+    }
+
+    .btn-secondary {
+      color: var(--forest);
+      padding: 0.9rem 2rem;
+      border-radius: 3rem;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      border: 1.5px solid var(--forest);
+      transition: all 0.3s;
+    }
+
+    .btn-secondary:hover {
+      background: var(--forest);
+      color: white;
+    }
+
+    .hero-stats {
+      display: flex; gap: 2.5rem; margin-top: 3rem;
+    }
+
+    .stat-item { display: flex; flex-direction: column; gap: 0.2rem; }
+
+    .stat-num {
+      font-family: var(--ff-display);
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--forest);
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Hero visual right */
+    .hero-right {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .hero-visual {
+      width: 420px; height: 520px;
+      position: relative;
+    }
+
+    .hero-card-main {
+      width: 340px; height: 420px;
+      background: var(--forest);
+      border-radius: 2rem;
+      position: absolute;
+      top: 40px; left: 40px;
+      overflow: hidden;
+      display: flex; align-items: flex-end;
+      padding: 2rem;
+    }
+
+    .hero-card-main::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(200,169,110,0.3) 0%, transparent 60%);
+    }
+
+    .hero-card-text {
+      position: relative; z-index: 1;
+      color: white;
+    }
+
+    .hero-card-text h3 {
+      font-family: var(--ff-display);
+      font-size: 1.6rem;
+      font-style: italic;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-card-text p {
+      font-size: 0.8rem;
+      opacity: 0.7;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    /* Floating elements */
+    .float-tag {
+      position: absolute;
+      background: white;
+      border-radius: 1rem;
+      padding: 0.75rem 1.2rem;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--forest);
+      display: flex; align-items: center; gap: 0.5rem;
+      animation: floatY 3s ease-in-out infinite;
+    }
+
+    .float-tag.t1 { top: 0; left: 0; animation-delay: 0s; }
+    .float-tag.t2 { bottom: 20px; right: 0; animation-delay: 1.5s; }
+    .float-tag .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--earth); }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* Big decorative circle */
+    .hero-circle {
+      position: absolute;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      border: 1px solid rgba(200,169,110,0.2);
+      top: -60px; right: -60px;
+      z-index: 1;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION COMMONS
+    ═══════════════════════════════════════════ */
+    section { padding: 6rem 5%; }
+
+    .section-tag {
+      font-family: var(--ff-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--earth);
+      margin-bottom: 1rem;
+      display: flex; align-items: center; gap: 0.8rem;
+    }
+
+    .section-tag::before {
+      content: '';
+      width: 30px; height: 1px; background: var(--earth);
+    }
+
+    .section-title {
+      font-family: var(--ff-display);
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--midnight);
+      margin-bottom: 1rem;
+    }
+
+    .section-title em { color: var(--forest); font-style: italic; }
+
+    .section-desc {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 560px;
+    }
+
+    /* ═══════════════════════════════════════════
+       FILOSOFÍA (brand strip)
+    ═══════════════════════════════════════════ */
+    #filosofia {
+      background: var(--forest);
+      padding: 5rem 5%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    #filosofia .section-tag { color: var(--earth); }
+    #filosofia .section-tag::before { background: var(--earth); }
+
+    #filosofia .section-title { color: white; }
+
+    .filosofia-quote {
+      border-left: 3px solid var(--earth);
+      padding-left: 2rem;
+      color: rgba(255,255,255,0.85);
+      font-family: var(--ff-display);
+      font-size: 1.3rem;
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    .filosofia-pillars {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+    }
+
+    .pillar {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      transition: all 0.3s;
+    }
+
+    .pillar:hover {
+      background: rgba(200,169,110,0.15);
+      border-color: var(--earth);
+      transform: translateY(-3px);
+    }
+
+    .pillar-icon { font-size: 1.8rem; margin-bottom: 0.8rem; }
+    .pillar h4 { color: white; font-size: 0.95rem; font-weight: 600; margin-bottom: 0.4rem; }
+    .pillar p { color: rgba(255,255,255,0.6); font-size: 0.82rem; line-height: 1.5; }
+
+    /* ═══════════════════════════════════════════
+       SERVICIOS
+    ═══════════════════════════════════════════ */
+    #servicios {
+      background: var(--warm);
+    }
+
+    .servicios-header {
+      display: flex; justify-content: space-between; align-items: flex-end;
+      margin-bottom: 4rem; flex-wrap: wrap; gap: 2rem;
+    }
+
+    .servicios-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 2.5rem;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      cursor: default;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+    }
+
+    .service-card.featured {
+      background: var(--midnight);
+      grid-row: span 1;
+    }
+
+    .service-card.featured .service-name,
+    .service-card.featured .service-desc,
+    .service-card.featured .service-detail { color: white; }
+
+    .service-card.featured .service-detail { opacity: 0.6; }
+
+    .service-card-bg {
+      position: absolute;
+      width: 200px; height: 200px;
+      border-radius: 50%;
+      opacity: 0.07;
+      right: -60px; bottom: -60px;
+    }
+
+    .service-card.featured .service-card-bg { background: var(--earth); opacity: 0.15; }
+
+    .service-tag {
+      display: inline-block;
+      font-family: var(--ff-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--earth);
+      background: rgba(200,169,110,0.12);
+      padding: 0.3rem 0.8rem;
+      border-radius: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-card.featured .service-tag {
+      color: var(--spark);
+      background: rgba(232,197,71,0.15);
+    }
+
+    .service-icon { font-size: 2.5rem; margin-bottom: 1rem; display: block; }
+
+    .service-name {
+      font-family: var(--ff-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--midnight);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .service-details {
+      display: flex; flex-direction: column; gap: 0.5rem;
+    }
+
+    .service-detail {
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+
+    .service-detail::before {
+      content: '→';
+      color: var(--earth);
+      font-weight: 700;
+    }
+
+    .service-cta {
+      margin-top: 2rem;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--forest);
+      text-decoration: none;
+      transition: gap 0.2s;
+    }
+
+    .service-card.featured .service-cta { color: var(--spark); }
+
+    .service-cta:hover { gap: 0.9rem; }
+
+    /* ═══════════════════════════════════════════
+       SOBRE MÍ
+    ═══════════════════════════════════════════ */
+    #sobre-mi {
+      display: grid; grid-template-columns: 1fr 1.1fr;
+      gap: 6rem; align-items: center;
+    }
+
+    .sobre-visual {
+      position: relative;
+    }
+
+    .sobre-img-placeholder {
+      width: 100%; aspect-ratio: 3/4;
+      background: linear-gradient(135deg, var(--forest) 0%, #1a3a2e 100%);
+      border-radius: 2rem;
+      position: relative; overflow: hidden;
+    }
+
+    .sobre-img-placeholder img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .sobre-img-placeholder::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(45,74,62,0.35) 100%);
+      pointer-events: none;
+    }
+
+    .sobre-badge {
+      position: absolute;
+      bottom: -20px; right: -20px;
+      width: 120px; height: 120px;
+      background: var(--earth);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(200,169,110,0.4);
+    }
+
+    .sobre-badge .num {
+      font-family: var(--ff-display);
+      font-size: 1.8rem; font-weight: 900;
+      color: white; line-height: 1;
+    }
+
+    .sobre-badge .label {
+      font-size: 0.6rem; color: white; opacity: 0.9;
+      text-transform: uppercase; letter-spacing: 0.08em;
+    }
+
+    .sobre-content { }
+
+    .sobre-skills {
+      display: flex; flex-wrap: wrap; gap: 0.7rem;
+      margin: 2rem 0;
+    }
+
+    .skill-tag {
+      font-size: 0.8rem;
+      padding: 0.4rem 1rem;
+      border-radius: 2rem;
+      background: var(--warm);
+      color: var(--forest);
+      font-weight: 500;
+      border: 1px solid rgba(45,74,62,0.15);
+      transition: all 0.2s;
+    }
+
+    .skill-tag:hover {
+      background: var(--forest);
+      color: white;
+      border-color: var(--forest);
+    }
+
+    .sobre-quote {
+      background: var(--forest);
+      color: white;
+      padding: 2rem;
+      border-radius: 1.2rem;
+      margin-top: 2rem;
+      position: relative;
+    }
+
+    .sobre-quote::before {
+      content: '"';
+      font-family: var(--ff-display);
+      font-size: 6rem;
+      color: var(--earth);
+      position: absolute;
+      top: -20px; left: 20px;
+      line-height: 1;
+      opacity: 0.6;
+    }
+
+    .sobre-quote p {
+      font-family: var(--ff-display);
+      font-style: italic;
+      font-size: 1.05rem;
+      line-height: 1.6;
+      position: relative; z-index: 1;
+    }
+
+    /* ═══════════════════════════════════════════
+       CLIENTES
+    ═══════════════════════════════════════════ */
+    #clientes {
+      background: var(--warm);
+      text-align: center;
+    }
+
+    .clientes-header { margin-bottom: 3rem; }
+
+    .clientes-logos {
+      display: flex; justify-content: center;
+      gap: 3rem; flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+
+    .logo-pill {
+      background: white;
+      border-radius: 1rem;
+      padding: 1.2rem 2.5rem;
+      font-family: var(--ff-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--forest);
+      letter-spacing: 0.05em;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      transition: all 0.3s;
+    }
+
+    .logo-pill:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .geo-strip {
+      display: flex; justify-content: center;
+      gap: 1rem; flex-wrap: wrap;
+    }
+
+    .geo-tag {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.85rem; font-weight: 500;
+      color: var(--forest);
+      background: white;
+      padding: 0.5rem 1.2rem;
+      border-radius: 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+
+    /* ═══════════════════════════════════════════
+       PROCESO
+    ═══════════════════════════════════════════ */
+    #proceso {
+      background: var(--midnight);
+      padding: 6rem 5%;
+    }
+
+    #proceso .section-tag { color: var(--earth); }
+    #proceso .section-tag::before { background: var(--earth); }
+    #proceso .section-title { color: white; }
+
+    .proceso-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 2rem; margin-top: 4rem;
+    }
+
+    .proceso-step {
+      position: relative;
+      padding: 2rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 1.2rem;
+      transition: all 0.3s;
+    }
+
+    .proceso-step:hover {
+      background: rgba(200,169,110,0.08);
+      border-color: rgba(200,169,110,0.3);
+    }
+
+    .step-num {
+      font-family: var(--ff-display);
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: rgba(200,169,110,0.2);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-icon { font-size: 1.8rem; margin-bottom: 1rem; }
+    .step-title { color: white; font-weight: 600; margin-bottom: 0.7rem; }
+    .step-desc { color: rgba(255,255,255,0.5); font-size: 0.85rem; line-height: 1.6; }
+
+    /* Connector arrow */
+    .proceso-step:not(:last-child)::after {
+      content: '→';
+      position: absolute;
+      right: -1.2rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--earth);
+      font-size: 1.2rem;
+      z-index: 2;
+    }
+
+    /* ═══════════════════════════════════════════
+       REDES SOCIALES
+    ═══════════════════════════════════════════ */
+    #redes {
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .redes-header { margin-bottom: 3rem; }
+
+    .redes-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 2rem; max-width: 800px; margin: 0 auto;
+    }
+
+    .red-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 2.5rem 2rem;
+      text-decoration: none;
+      display: flex; flex-direction: column; align-items: center; gap: 1rem;
+      border: 2px solid transparent;
+      transition: all 0.3s;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    .red-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+
+    .red-card.instagram:hover { border-color: #E1306C; }
+    .red-card.tiktok:hover { border-color: #010101; }
+    .red-card.linkedin:hover { border-color: #0A66C2; }
+
+    .red-icon {
+      width: 64px; height: 64px;
+      border-radius: 1.2rem;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2rem;
+    }
+
+    .red-card.instagram .red-icon {
+      background: linear-gradient(135deg, #F58529, #DD2A7B, #8134AF);
+    }
+
+    .red-card.tiktok .red-icon {
+      background: #010101;
+    }
+
+    .red-card.linkedin .red-icon {
+      background: #0A66C2;
+    }
+
+    .red-name {
+      font-family: var(--ff-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--midnight);
+    }
+
+    .red-handle {
+      font-family: var(--ff-mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .red-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .red-btn {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1.5rem;
+      border-radius: 2rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .red-card.instagram .red-btn { background: linear-gradient(135deg, #F58529, #DD2A7B); }
+    .red-card.tiktok .red-btn { background: #010101; }
+    .red-card.linkedin .red-btn { background: #0A66C2; }
+
+    /* ═══════════════════════════════════════════
+       CONTACTO
+    ═══════════════════════════════════════════ */
+    #contacto {
+      background: var(--forest);
+      padding: 7rem 5%;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 5rem; align-items: center;
+    }
+
+    #contacto .section-tag { color: var(--earth); }
+    #contacto .section-tag::before { background: var(--earth); }
+    #contacto .section-title { color: white; }
+    #contacto .section-desc { color: rgba(255,255,255,0.7); }
+
+    .contacto-info {
+      margin-top: 3rem;
+      display: flex; flex-direction: column; gap: 1.5rem;
+    }
+
+    .info-row {
+      display: flex; align-items: center; gap: 1rem;
+      color: rgba(255,255,255,0.8);
+      font-size: 0.95rem;
+    }
+
+    .info-icon {
+      width: 44px; height: 44px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+
+    .contacto-form-wrap {
+      background: white;
+      border-radius: 2rem;
+      padding: 3rem;
+    }
+
+    .form-title {
+      font-family: var(--ff-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--midnight);
+      margin-bottom: 2rem;
+    }
+
+    .form-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+    .form-group.full { grid-column: span 2; }
+
+    .form-group label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 0.8rem 1rem;
+      border: 1.5px solid #E5E5E5;
+      border-radius: 0.8rem;
+      font-family: var(--ff-body);
+      font-size: 0.9rem;
+      color: var(--text);
+      background: #FAFAFA;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--earth);
+      background: white;
+    }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-submit {
+      width: 100%;
+      background: var(--forest);
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 3rem;
+      font-family: var(--ff-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-top: 1rem;
+      display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+    }
+
+    .form-submit:hover {
+      background: var(--earth);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-cta {
+      margin-top: 1rem;
+      width: 100%;
+      background: #25D366;
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 3rem;
+      font-family: var(--ff-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+      text-decoration: none;
+    }
+
+    .whatsapp-cta:hover {
+      background: #128C7E;
+      transform: translateY(-2px);
+    }
+
+    /* ═══════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════ */
+    footer {
+      background: var(--midnight);
+      padding: 3rem 5%;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1.5rem;
+    }
+
+    .footer-brand {
+      font-family: var(--ff-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: white;
+    }
+
+    .footer-brand span { color: var(--earth); font-style: italic; }
+
+    .footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+    }
+
+    .footer-links {
+      display: flex; gap: 1.5rem;
+    }
+
+    .footer-links a {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--earth); }
+
+    /* ═══════════════════════════════════════════
+       WHATSAPP FLOAT
+    ═══════════════════════════════════════════ */
+    .wa-float {
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      z-index: 999;
+      width: 56px; height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+      transition: all 0.3s;
+      animation: waPulse 2.5s infinite;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 30px rgba(37,211,102,0.5);
+    }
+
+    @keyframes waPulse {
+      0%, 100% { box-shadow: 0 6px 20px rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 6px 30px rgba(37,211,102,0.7); }
+    }
+
+    /* ═══════════════════════════════════════════
+       ENTRANCE ANIMATIONS
+    ═══════════════════════════════════════════ */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ═══════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .servicios-grid { grid-template-columns: 1fr 1fr; }
+      .proceso-grid { grid-template-columns: 1fr 1fr; }
+      .proceso-step::after { display: none; }
+    }
+
+    @media (max-width: 768px) {
+      #hero { grid-template-columns: 1fr; padding-top: 6rem; gap: 2rem; }
+      .hero-right { display: none; }
+      .hero-title { font-size: clamp(2.5rem, 10vw, 4rem); }
+      .hero-stats { gap: 1.5rem; }
+
+      #filosofia { grid-template-columns: 1fr; gap: 3rem; }
+      .filosofia-pillars { grid-template-columns: 1fr 1fr; }
+
+      .servicios-grid { grid-template-columns: 1fr; }
+      #sobre-mi { grid-template-columns: 1fr; gap: 3rem; }
+      .sobre-visual { max-width: 300px; margin: 0 auto; }
+
+      .redes-grid { grid-template-columns: 1fr; }
+
+      #contacto { grid-template-columns: 1fr; gap: 3rem; }
+
+      .proceso-grid { grid-template-columns: 1fr; }
+
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: fixed; top: 70px; left: 0; right: 0;
+        background: var(--cream);
+        padding: 2rem 5%;
+        border-bottom: 1px solid rgba(200,169,110,0.2);
+        gap: 1.2rem;
+        z-index: 99;
+      }
+
+      footer { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; }
+
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════
+       NAV
+  ═══════════════════════════ -->
+
+  <nav id="main-nav">
+    <a href="#hero" class="nav-logo">Inteligencia <span>Natural</span></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#sobre-mi">Nosotros</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#clientes">Clientes</a></li>
+      <li><a href="#contacto" class="nav-cta">Hablemos</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════
+       HERO
+  ═══════════════════════════ -->
+
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-noise"></div>
+
+    <div class="hero-left">
+      <div class="hero-eyebrow">Arte · Agile · Humanidad</div>
+
+      <h1 class="hero-title">
+        Activa el
+        <em>flow</em>
+        de tu <span class="accent">equipo</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        La creatividad es el punto más alto de la inteligencia humana.
+        Potenciamos equipos empresariales desde el ser, combinando arte,
+        juego y metodología Agile.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn-primary">
+          Solicitar cotización →
+        </a>
+        <a href="#servicios" class="btn-secondary">Ver servicios</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Países</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">A medida</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Industrias</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-visual">
+        <div class="hero-circle"></div>
+        <div class="hero-card-main">
+          <div class="hero-card-text">
+            <h3>Experiencias que transforman desde adentro</h3>
+            <p>Team Building · BTL · Talleres</p>
+          </div>
+        </div>
+        <div class="float-tag t1">
+          <span class="dot"></span> Arte + Agile
+        </div>
+        <div class="float-tag t2">
+          <span class="dot"></span> Resultados reales
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       FILOSOFÍA
+  ═══════════════════════════ -->
+
+  <section id="filosofia">
+    <div class="fade-up">
+      <div class="section-tag">Nuestra filosofía</div>
+      <blockquote class="filosofia-quote">
+        "El punto máximo de la inteligencia humana es la creatividad —
+        esa chispa que se expresa en la tecnología, la medicina y el arte.
+        Inteligencia Natural protege, potencia y alimenta ese estado de flow."
+      </blockquote>
+    </div>
+    <div class="filosofia-pillars fade-up">
+      <div class="pillar">
+        <div class="pillar-icon">🎭</div>
+        <h4>Arte como metodología</h4>
+        <p>Formación actoral aplicada al desarrollo de equipos y liderazgo.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">⚡</div>
+        <h4>Mindset Agile</h4>
+        <p>Diseño de experiencias con lógica iterativa y orientada a resultados.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🎮</div>
+        <h4>Aprendizaje lúdico</h4>
+        <p>Todo parte del juego y la participación colectiva consciente.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">🌿</div>
+        <h4>El humano primero</h4>
+        <p>Transversal a cualquier industria: cuando potencias al ser, crece la empresa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       SERVICIOS
+  ═══════════════════════════ -->
+
+  <section id="servicios">
+    <div class="servicios-header">
+      <div>
+        <div class="section-tag">Lo que ofrecemos</div>
+        <h2 class="section-title">Servicios diseñados<br><em>para tu equipo</em></h2>
+      </div>
+      <p class="section-desc">
+        Cada experiencia se diseña a medida. La base es siempre el juego,
+        la participación y la consciencia de lo humano.
+      </p>
+    </div>
+
+    <div class="servicios-grid">
+
+      <!-- TEAM BUILDING - FEATURED -->
+      <div class="service-card featured fade-up">
+        <div class="service-card-bg"></div>
+        <span class="service-tag">★ Servicio estrella</span>
+        <span class="service-icon">🤝</span>
+        <h3 class="service-name">Team Building</h3>
+        <p class="service-desc">
+          El líder ha identificado una problemática. Nosotros diseñamos
+          la solución a medida — una experiencia que fortalece al equipo
+          desde cada individuo.
+        </p>
+        <div class="service-details">
+          <span class="service-detail">Duración: 3 a 4 horas</span>
+          <span class="service-detail">Hasta 10 personas</span>
+          <span class="service-detail">Formato presencial</span>
+          <span class="service-detail">Diagnóstico + diseño personalizado</span>
+        </div>
+        <a href="#contacto" class="service-cta">Cotizar ahora →</a>
+      </div>
+
+      <!-- TALLERES -->
+      <div class="service-card fade-up">
+        <div class="service-card-bg" style="background: var(--earth);"></div>
+        <span class="service-tag">Conocimiento</span>
+        <span class="service-icon">📚</span>
+        <h3 class="service-name">Talleres Empresariales</h3>
+        <p class="service-desc">
+          Capacitaciones y refuerzos técnicos entregados de forma
+          divertida e innovadora. El conocimiento que ya tienen,
+          activado de manera diferente.
+        </p>
+        <div class="service-details">
+          <span class="service-detail">1 a 2 horas</span>
+          <span class="service-detail">100+ personas</span>
+          <span class="service-detail">Presencial · Virtual · Híbrido</span>
+        </div>
+        <a href="#contacto" class="service-cta">Solicitar info →</a>
+      </div>
+
+      <!-- BTL -->
+      <div class="service-card fade-up">
+        <div class="service-card-bg" style="background: var(--forest);"></div>
+        <span class="service-tag">Eventos</span>
+        <span class="service-icon">🎬</span>
+        <h3 class="service-name">BTL Corporativo</h3>
+        <p class="service-desc">
+          Activaciones con personajes y sketches personalizados con los
+          valores, misión y visión de tu empresa. Para eventos, celebraciones
+          y lanzamientos memorables.
+        </p>
+        <div class="service-details">
+          <span class="service-detail">1 a 8 horas (a demanda)</span>
+          <span class="service-detail">10 a 1000+ personas</span>
+          <span class="service-detail">Presencial · Virtual · Híbrido</span>
+        </div>
+        <a href="#contacto" class="service-cta">Solicitar info →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       SOBRE MÍ
+  ═══════════════════════════ -->
+
+  <section id="sobre-mi">
+    <div class="sobre-visual fade-up">
+      <div class="sobre-img-placeholder">
+        <img src="assets/fundadora.jpg" alt="Jennyfer Alejandra Salazar Mercado, fundadora de Inteligencia Natural" loading="lazy" />
+      </div>
+      <div class="sobre-badge">
+        <span class="num">4+</span>
+        <span class="label">Países atendidos</span>
+      </div>
+    </div>
+
+    <div class="sobre-content fade-up">
+      <div class="section-tag">Sobre la fundadora</div>
+      <h2 class="section-title">Arte, <em>análisis</em><br>y humanidad</h2>
+      <p class="section-desc" style="margin-top: 1rem;">
+        Soy actriz, facilitadora y practicante de metodologías Agile.
+        Soy analítica, observadora y profundamente sensible al ambiente.
+        Esa combinación me permite diseñar experiencias que cruzan el mundo
+        del arte con el fortalecimiento real de equipos, dirigidas
+        al individuo y al colectivo al mismo tiempo.
+      </p>
+
+      <div class="sobre-skills">
+        <span class="skill-tag">Formación actoral</span>
+        <span class="skill-tag">Certificación Agile</span>
+        <span class="skill-tag">Diseño de experiencias</span>
+        <span class="skill-tag">Facilitación</span>
+        <span class="skill-tag">Liderazgo creativo</span>
+        <span class="skill-tag">Inteligencia emocional</span>
+      </div>
+
+      <div class="sobre-quote">
+        <p>Creo que lo transversal en todas las industrias es el humano.
+        En la medida en que potenciemos la integridad y capacidad de Ser Humanos,
+        se potencian las empresas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       PROCESO
+  ═══════════════════════════ -->
+
+  <section id="proceso">
+    <div style="text-align:center; margin-bottom: 0;">
+      <div class="section-tag" style="justify-content:center;">Así trabajamos</div>
+      <h2 class="section-title" style="color:white; text-align:center;">Del diagnóstico a la <em>transformación</em></h2>
+    </div>
+    <div class="proceso-grid">
+      <div class="proceso-step fade-up">
+        <div class="step-num">01</div>
+        <div class="step-icon">🔍</div>
+        <h4 class="step-title">Diagnóstico</h4>
+        <p class="step-desc">Conversamos con el líder para entender la problemática real del equipo y sus objetivos.</p>
+      </div>
+      <div class="proceso-step fade-up">
+        <div class="step-num">02</div>
+        <div class="step-icon">🎨</div>
+        <h4 class="step-title">Diseño</h4>
+        <p class="step-desc">Creamos una experiencia a medida cruzando arte, juego y metodología Agile.</p>
+      </div>
+      <div class="proceso-step fade-up">
+        <div class="step-num">03</div>
+        <div class="step-icon">🚀</div>
+        <h4 class="step-title">Ejecución</h4>
+        <p class="step-desc">Facilitamos la experiencia con energía, presencia escénica y total compromiso.</p>
+      </div>
+      <div class="proceso-step fade-up">
+        <div class="step-num">04</div>
+        <div class="step-icon">🌱</div>
+        <h4 class="step-title">Impacto</h4>
+        <p class="step-desc">El equipo se lleva consciencia, conexión y herramientas concretas para seguir creciendo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       CLIENTES
+  ═══════════════════════════ -->
+
+  <section id="clientes">
+    <div class="clientes-header">
+      <div class="section-tag" style="justify-content:center;">Han confiado en nosotros</div>
+      <h2 class="section-title">Empresas e instituciones<br><em>que lo vivieron</em></h2>
+    </div>
+
+    <div class="clientes-logos fade-up">
+      <div class="logo-pill">Bayer</div>
+      <div class="logo-pill">Ministerios Públicos</div>
+      <div class="logo-pill">Tu empresa aquí</div>
+    </div>
+
+    <div class="section-tag" style="justify-content:center; margin-bottom:1rem;">Operamos en</div>
+    <div class="geo-strip fade-up">
+      <span class="geo-tag">🇨🇴 Bogotá, Colombia</span>
+      <span class="geo-tag">🇪🇨 Quito, Ecuador</span>
+      <span class="geo-tag">🇵🇪 Lima, Perú</span>
+      <span class="geo-tag">🇨🇱 Santiago, Chile</span>
+      <span class="geo-tag">✈️ Viajamos a donde nos necesites</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       REDES SOCIALES
+  ═══════════════════════════ -->
+
+  <section id="redes">
+    <div class="redes-header">
+      <div class="section-tag" style="justify-content:center;">Síguenos</div>
+      <h2 class="section-title">Conéctate con<br><em>nuestra comunidad</em></h2>
+      <p class="section-desc" style="margin: 1rem auto 0; text-align:center;">
+        Mira experiencias reales, momentos de los talleres y contenido para potenciar equipos.
+      </p>
+    </div>
+
+    <div class="redes-grid fade-up">
+
+      <a href="https://www.instagram.com/alejandrasincancer" target="_blank" rel="noopener noreferrer" class="red-card instagram">
+        <div class="red-icon">📸</div>
+        <div class="red-name">Instagram</div>
+        <div class="red-handle">@alejandrasincancer</div>
+        <p class="red-desc">Fotos de talleres, BTL y momentos detrás de escena de las experiencias.</p>
+        <span class="red-btn">Ver perfil</span>
+      </a>
+
+      <a href="https://www.tiktok.com/@alejandrasincancer" target="_blank" rel="noopener noreferrer" class="red-card tiktok">
+        <div class="red-icon">🎵</div>
+        <div class="red-name">TikTok</div>
+        <div class="red-handle">@alejandrasincancer</div>
+        <p class="red-desc">Videos de activaciones, tips de facilitación y el proceso creativo en acción.</p>
+        <span class="red-btn">Ver perfil</span>
+      </a>
+
+    </div>
+
+    <div style="margin-top: 1.5rem; text-align:center;">
+      <a href="https://www.linkedin.com/in/jennyfer-alejandra-salazar-mercado/" target="_blank" rel="noopener noreferrer" class="red-card linkedin" style="max-width:360px; margin:0 auto; display:flex;">
+        <div class="red-icon">💼</div>
+        <div class="red-name">LinkedIn</div>
+        <div class="red-handle">/in/jennyfer-alejandra-salazar-mercado</div>
+        <p class="red-desc">Artículos, casos de éxito y conexiones profesionales.</p>
+        <span class="red-btn">Conectar</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       CONTACTO
+  ═══════════════════════════ -->
+
+  <section id="contacto">
+    <div class="fade-up">
+      <div class="section-tag">Hablemos</div>
+      <h2 class="section-title">¿Listo para activar<br><em>tu equipo?</em></h2>
+      <p class="section-desc">
+        Cuéntanos la situación de tu equipo y diseñamos juntos
+        la experiencia perfecta. Cotización personalizada sin compromiso.
+      </p>
+
+      <div class="contacto-info">
+        <div class="info-row">
+          <div class="info-icon">📍</div>
+          <span>Bogotá, Colombia · También en Ecuador, Perú y Chile</span>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">💬</div>
+          <span>Respuesta por WhatsApp en menos de 24 horas</span>
+        </div>
+        <div class="info-row">
+          <div class="info-icon">🎯</div>
+          <span>Cotizaciones a medida · Sin costo · Sin compromiso</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contacto-form-wrap fade-up">
+      <div class="form-title">Solicita tu cotización</div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Tu nombre</label>
+          <input type="text" placeholder="María González" />
+        </div>
+        <div class="form-group">
+          <label>Empresa</label>
+          <input type="text" placeholder="Nombre de tu empresa" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="maria@empresa.com" />
+        </div>
+        <div class="form-group">
+          <label>WhatsApp</label>
+          <input type="tel" placeholder="+57 300 000 0000" />
+        </div>
+        <div class="form-group full">
+          <label>Servicio de interés</label>
+          <select>
+            <option value="">¿Qué necesitas?</option>
+            <option value="team-building">Team Building</option>
+            <option value="taller">Taller Empresarial</option>
+            <option value="btl">BTL Corporativo</option>
+            <option value="paquete">Paquete personalizado</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label>Cuéntanos brevemente</label>
+          <textarea placeholder="¿Cuántas personas? ¿Qué situación quieres trabajar? ¿Fecha aproximada?"></textarea>
+        </div>
+      </div>
+
+      <button type="button" class="form-submit" onclick="handleFormSubmit()">
+        Enviar solicitud ✉️
+      </button>
+
+      <a href="https://wa.me/573124999658?text=Hola%2C%20me%20interesa%20conocer%20sus%20servicios%20de%20team%20building"
+         target="_blank" class="whatsapp-cta">
+        💬 O escríbenos directo por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════
+       FOOTER
+  ═══════════════════════════ -->
+
+  <footer>
+    <div class="footer-brand">Inteligencia <span>Natural</span></div>
+    <p class="footer-copy">© 2025 Inteligencia Natural · inteligencianatural.studio<br>Bogotá, Colombia · Ecuador · Perú · Chile</p>
+    <div class="footer-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/573124999658?text=Hola%2C%20me%20interesa%20conocer%20sus%20servicios"
+     target="_blank" class="wa-float" aria-label="WhatsApp" title="Escríbenos">
+    💬
+  </a>
+
+  <!-- ═══════════════════════════
+       JAVASCRIPT
+  ═══════════════════════════ -->
+
+  <script>
+    // Menú hamburguesa
+    function toggleMenu() {
+      const links = document.getElementById('nav-links');
+      links.classList.toggle('open');
+    }
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Nav scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('main-nav');
+      if (window.scrollY > 50) {
+        nav.style.boxShadow = '0 4px 30px rgba(0,0,0,0.08)';
+      } else {
+        nav.style.boxShadow = 'none';
+      }
+    });
+
+    // Form submit handler — conectar con backend / Formspree / EmailJS
+    function handleFormSubmit() {
+      const nombre = document.querySelector('input[placeholder="María González"]').value;
+      const empresa = document.querySelector('input[placeholder="Nombre de tu empresa"]').value;
+      const whatsapp = document.querySelector('input[type="tel"]').value;
+
+      if (!nombre || !empresa) {
+        alert('Por favor completa al menos tu nombre y empresa.');
+        return;
+      }
+
+      const msg = encodeURIComponent(
+        `Hola! Soy ${nombre} de ${empresa}. Me interesa conocer sus servicios de Inteligencia Natural. WhatsApp: ${whatsapp}`
+      );
+
+      window.open(`https://wa.me/573124999658?text=${msg}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
